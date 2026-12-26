@@ -1,0 +1,6 @@
+# Placeholder: Vagrant deployment is not yet implemented.
+# Do not use `vagrant up` until a supported configuration is available.
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "<org>/<box>"
+end

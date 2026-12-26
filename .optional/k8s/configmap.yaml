@@ -1,0 +1,8 @@
+# Optional Kubernetes ConfigMap template.
+# Customize according to application requirements.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: example-config
+data:
+  APP_ENV: "development"

@@ -1,0 +1,14 @@
+# Optional Kubernetes Service template.
+# Customize according to application requirements.
+apiVersion: v1
+kind: Service
+metadata:
+  name: example-service
+spec:
+  type: ClusterIP
+  selector:
+    app: example-app
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80

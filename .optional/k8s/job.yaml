@@ -1,0 +1,16 @@
+# Optional Kubernetes Job template.
+# Customize according to application requirements.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: example-job
+spec:
+  suspend: true
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: example-job
+          image: busybox:1.37
+          command: ["echo", "Example job"]
